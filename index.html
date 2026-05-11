@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rohit Wanje — Developer Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="orb orb1"></div>
+<div class="orb orb2"></div>
+
+<nav>
+  <a href="#hero" class="nav-logo">RW.</a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="mobile-nav-link">About</a>
+  <a href="#skills" class="mobile-nav-link">Skills</a>
+  <a href="#projects" class="mobile-nav-link">Projects</a>
+  <a href="#education" class="mobile-nav-link">Education</a>
+  <a href="#contact" class="mobile-nav-link">Contact</a>
+</div>
+
+<div id="hero">
+  <div class="hero-inner" style="display:flex;align-items:center;justify-content:space-between;gap:3rem;flex-wrap:wrap;">
+    <div>
+      <div class="hero-tag">Available for opportunities</div>
+      <h1 class="hero-name">Rohit<br><span>Wanje</span></h1>
+      <p class="hero-sub">I am a passionate developer who enjoys building responsive websites, solving programming problems, and creating practical software projects using modern technologies such as HTML, CSS, JavaScript, Java, Python, and MySQL.</p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">View Projects →</a>
+        <a href="#contact" class="btn btn-outline">Get In Touch</a>
+      </div>
+    </div>
+    <div style="flex-shrink:0;">
+      <div id="profile-photo" style="width:220px;height:220px;border-radius:50%;border:3px solid var(--accent);overflow:hidden;background:var(--bg3);display:flex;align-items:center;justify-content:center;box-shadow:0 0 40px rgba(124,106,247,0.3);">
+        <img src="profile.jpeg" alt="Rohit Wanje" style="width:130%;height:130%;object-fit:cover;object-position:top;">
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="section-header reveal">
+    <span class="section-num">01</span>
+    <h2 class="section-title">About Me</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>I'm a <strong>detail-oriented BCA graduate</strong> from Nanded, Maharashtra, with a solid foundation in computer applications, programming, and web development.</p>
+      <p>I enjoy building real-world applications — from full-stack web platforms to desktop tools — using technologies like <strong>Java, Python, HTML/CSS/JS, and MySQL</strong>.</p>
+      <p>Beyond web development, I have knowledge of <strong>Core Python</strong>, which I use for scripting, automation, and problem-solving. I'm always eager to grow, take on challenges, and contribute to innovative projects.</p>
+    </div>
+    <div class="about-stats reveal">
+      <div class="stat-box"><div class="stat-num">8.21</div><div class="stat-label">CGPA</div></div>
+      <div class="stat-box"><div class="stat-num">4+</div><div class="stat-label">Projects Built</div></div>
+      <div class="stat-box"><div class="stat-num">6+</div><div class="stat-label">Technologies</div></div>
+      <div class="stat-box"><div class="stat-num">2026</div><div class="stat-label">Graduating</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="section-header reveal">
+    <span class="section-num">02</span>
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <div class="skill-icon">🌐</div>
+      <div class="skill-category">Web Development</div>
+      <div class="skill-tags">
+        <span class="tag tag-purple">HTML5</span><span class="tag tag-purple">CSS3</span><span class="tag tag-purple">JavaScript</span><span class="tag tag-purple">PHP</span><span class="tag tag-purple">Responsive Design</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-icon">☕</div>
+      <div class="skill-category">Programming Languages</div>
+      <div class="skill-tags">
+        <span class="tag tag-teal">Java</span><span class="tag tag-teal">Core Java</span><span class="tag tag-teal">C++</span><span class="tag tag-teal">Python</span><span class="tag tag-teal">OOP Concepts</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-icon">🗄️</div>
+      <div class="skill-category">Database</div>
+      <div class="skill-tags">
+        <span class="tag tag-red">MySQL</span><span class="tag tag-red">CRUD Operations</span><span class="tag tag-red">SQL Joins</span><span class="tag tag-red">Query Optimization</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-icon">🛠️</div>
+      <div class="skill-category">Tools & Productivity</div>
+      <div class="skill-tags">
+        <span class="tag tag-teal">MS Word</span><span class="tag tag-teal">MS Excel</span><span class="tag tag-teal">Git</span><span class="tag tag-teal">GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="section-header reveal">
+    <span class="section-num">03</span>
+    <h2 class="section-title">Projects</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="projects-list">
+
+    <div class="project-card reveal">
+      <div>
+        <h3 class="project-title">E-Ayurveda Website</h3>
+        <p class="project-desc">A full-stack Ayurveda-focused web platform connecting users with herbal remedies, treatments, and wellness consultations. Features a searchable remedy catalogue, user authentication, profile management, and an admin panel for content management — all backed by a MySQL database.</p>
+        <div class="project-tech">
+          <span class="tag tag-purple">HTML</span><span class="tag tag-purple">CSS</span><span class="tag tag-purple">JavaScript</span><span class="tag tag-red">PHP</span><span class="tag tag-teal">MySQL</span><span class="tag tag-purple">Responsive Design</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Rohitwanje45" target="_blank" rel="noopener noreferrer" class="github-btn">⌥ GitHub</a>
+          <a href="https://github.com/Rohitwanje45/" target="_blank" rel="noopener noreferrer" class="live-btn">↗ Live Demo</a>
+        </div>
+      </div>
+      <div class="project-meta"></div>
+    </div>
+
+    <div class="project-card reveal">
+      <div>
+        <h3 class="project-title">SolarWatt Enterprises</h3>
+        <p class="project-desc">Created a responsive renewable energy website for SolarWatt Enterprises featuring modern UI design, customer inquiry integration, solar savings calculator, and optimized performance for all screen sizes.</p>
+        <div class="project-tech">
+          <span class="tag tag-purple">HTML</span><span class="tag tag-purple">CSS</span><span class="tag tag-purple">JavaScript</span><span class="tag tag-purple">Responsive Design</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Rohitwanje45" target="_blank" rel="noopener noreferrer" class="github-btn">⌥ GitHub</a>
+          <a href="https://www.solarwattenterprises.in/" target="_blank" rel="noopener noreferrer" class="live-btn">↗ Live Demo</a>
+        </div>
+      </div>
+      <div class="project-meta"></div>
+    </div>
+
+    <div class="project-card reveal">
+      <div>
+        <h3 class="project-title">Portfolio Website</h3>
+        <p class="project-desc">Responsive personal portfolio website with modern UI design showcasing projects, skills, and contact information.</p>
+        <div class="project-tech">
+          <span class="tag tag-purple">HTML</span><span class="tag tag-purple">CSS</span><span class="tag tag-purple">JavaScript</span><span class="tag tag-purple">Responsive Design</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Rohitwanje45" target="_blank" rel="noopener noreferrer" class="github-btn">⌥ GitHub</a>
+        </div>
+      </div>
+      <div class="project-meta"></div>
+    </div>
+
+    <div class="project-card reveal">
+      <div>
+        <h3 class="project-title">Library Management System</h3>
+        <p class="project-desc">A Java-based desktop application for managing books and users in a library. Implements OOP principles (inheritance, encapsulation, abstraction), book availability tracking, borrowing history, a fine calculation system with due date logic, and a search module for lookups by title, author, or ISBN.</p>
+        <div class="project-tech">
+          <span class="tag tag-teal">Java</span><span class="tag tag-teal">Core Java</span><span class="tag tag-teal">OOP</span><span class="tag tag-teal">Java Collections</span>
+        </div>
+        <div class="project-links">
+          <a href="https://github.com/Rohitwanje45" target="_blank" rel="noopener noreferrer" class="github-btn">⌥ GitHub</a>
+        </div>
+      </div>
+      <div class="project-meta"></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-header reveal">
+    <span class="section-num">04</span>
+    <h2 class="section-title">Education</h2>
+    <div class="section-line"></div>
+  </div>
+  <div class="edu-card reveal">
+    <div>
+      <div class="edu-degree">Bachelor of Computer Applications (BCA)</div>
+      <div class="edu-school">MGM's College of Computer Science and IT, Nanded, Maharashtra</div>
+      <div class="edu-cgpa">⭑ CGPA: 8.21 / 10</div>
+    </div>
+    <div class="edu-years">2023 — 2026</div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="contact-wrapper reveal">
+    <h2 class="contact-title">Let's <span>work together</span></h2>
+    <p class="contact-sub">I'm looking for entry-level opportunities where I can apply my skills and grow. Feel free to reach out — I'd love to connect.</p>
+    <div class="contact-links">
+      <a href="mailto:wanjerohit@gmail.com" class="contact-link contact-link-email">✉ wanjerohit@gmail.com</a>
+      <a href="https://github.com/Rohitwanje45" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-github">⌥ GitHub</a>
+      <a href="https://linkedin.com/in/rohitwanje45" target="_blank" rel="noopener noreferrer" class="contact-link contact-link-linkedin">↗ LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Rohit Wanje — Built with HTML, CSS & JS</p>
+</footer>
+
+<script src="script.js">
+</script>
+</body>
+</html>
